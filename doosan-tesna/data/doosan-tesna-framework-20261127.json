@@ -851,7 +851,7 @@
   "tax": 0.242,
   "unused_credit": 543.7,
   "band_multiple": "median",
-  "valuation_horizon": "2029Q2"
+  "valuation_horizon": "2029Q3"
  },
  "stage1": {
   "company": "두산테스나",
@@ -1171,10 +1171,11 @@
     723.8
    ],
    "regression": {
-    "slope": 0.0834,
-    "intercept": 284.2,
-    "r2": 0.325,
-    "n": 10
+    "slope": 0.08,
+    "intercept": 287.5,
+    "r2": 0.295,
+    "n": 10,
+    "quarters_used": "1Q24~2Q26"
    }
   },
   "tax": {
