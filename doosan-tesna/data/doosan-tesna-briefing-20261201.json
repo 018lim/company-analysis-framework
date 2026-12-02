@@ -1,0 +1,51 @@
+{
+ "schema_version": 1,
+ "company": "두산테스나",
+ "ticker": "131970",
+ "file": "브리핑",
+ "created": "2026-12-01",
+ "price_date": "2026-11-30",
+ "price": 71300,
+ "compared_to": "doosan-tesna-framework-20261127",
+ "last_reported_quarter": "2026Q3",
+ "next_briefing": "2026-12-15",
+ "values": {
+  "price_prev_1126": 57000,
+  "price_1127": 64100,
+  "price_1130": 71300,
+  "pbr_1130": 2.9,
+  "fair_price": {
+   "optimistic": 62243,
+   "base": 46300,
+   "pessimistic": 12724
+  },
+  "price_vs_fair_pct_1130": {
+   "optimistic": 15,
+   "base": 54
+  },
+  "required_pbr_3y": {
+   "1126": {
+    "optimistic": 1.92,
+    "base": 2.59
+   },
+   "1130": {
+    "optimistic": 2.41,
+    "base": 3.24,
+    "approx": true
+   }
+  },
+  "band_pbr": {
+   "p25": 1.66,
+   "median": 2.1,
+   "p75": 2.77
+  },
+  "driver_verdict": {
+   "D1": "관찰 필요(긍정 쪽)",
+   "D2": "관찰 필요",
+   "D3": "지속, 위험 커짐",
+   "D4": "관찰 필요, 신용 경계"
+  },
+  "price_move_verdict": "뚜렷한 원인 확인 안 됨 — 관찰 필요",
+  "ke": 0.1218
+ }
+}
