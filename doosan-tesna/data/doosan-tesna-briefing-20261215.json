@@ -1,0 +1,140 @@
+{
+ "schema_version": 1,
+ "company": "두산테스나",
+ "ticker": "131970",
+ "file": "브리핑",
+ "created": "2026-12-15",
+ "price_date": "2026-12-14",
+ "price": 63300,
+ "compared_to": [
+  "doosan-tesna-briefing-20261201",
+  "doosan-tesna-framework-20261127"
+ ],
+ "last_reported_quarter": "2026Q3",
+ "next_briefing": "2027-01-01",
+ "values": {
+  "pbr": 2.57,
+  "ke": 0.1159,
+  "ke_prev": 0.1218,
+  "rf": 0.03623,
+  "rf_date": "2026-12-14",
+  "credit_spread_change": 0.00187,
+  "credit_spread_note": "2026-10 값 대체(확인 안 됨)",
+  "beta": 0.93,
+  "mrp_base": 0.08383,
+  "band_pbr": {
+   "p25": 1.66,
+   "median": 2.098,
+   "p75": 2.773
+  },
+  "years_left": 2.797,
+  "div_pv": 416,
+  "fair_today": {
+   "opt": 63527,
+   "base": 47255,
+   "pess": 12984
+  },
+  "box_p25_p75": {
+   "opt": [
+    50351,
+    83832
+   ],
+   "base": [
+    37476,
+    62325
+   ]
+  },
+  "price_vs_fair_pct": {
+   "opt": -0.4,
+   "base": 34
+  },
+  "irr": {
+   "opt": 0.117,
+   "base": 0.005,
+   "pess": -0.37
+  },
+  "required_pbr3": {
+   "opt": 2.09,
+   "base": 2.82,
+   "pess": 10.5
+  },
+  "payoff": 0.005,
+  "price_2to1": 29832,
+  "price_3to1": 25620,
+  "n_implied": {
+   "opt": 5,
+   "base": 10
+  },
+  "history": {
+   "2026-11-26": {
+    "price": 57000,
+    "ke": 0.1218,
+    "required_pbr3": {
+     "opt": 1.92,
+     "base": 2.59
+    },
+    "irr": {
+     "opt": 0.157,
+     "base": 0.043
+    },
+    "n": {
+     "opt": 5,
+     "base": 10
+    }
+   },
+   "2026-11-30": {
+    "price": 71300,
+    "ke": 0.1218,
+    "required_pbr3": {
+     "opt": 2.4,
+     "base": 3.24
+    },
+    "irr": {
+     "opt": 0.07,
+     "base": -0.037
+    },
+    "n": {
+     "opt": 6,
+     "base": 12
+    }
+   },
+   "2026-12-14": {
+    "price": 63300,
+    "ke": 0.1159,
+    "required_pbr3": {
+     "opt": 2.09,
+     "base": 2.82
+    },
+    "irr": {
+     "opt": 0.117,
+     "base": 0.005
+    },
+    "n": {
+     "opt": 5,
+     "base": 10
+    }
+   }
+  },
+  "driver_verdict": {
+   "D1": "관찰 필요",
+   "D2": "관찰 필요",
+   "D3": "지속, 위험 커짐",
+   "D4": "관찰 필요, 신용 경계 강화"
+  },
+  "price_move": {
+   "from": "2026-11-30",
+   "to": "2026-12-14",
+   "return": -0.112,
+   "kosdaq_return_approx": -0.003,
+   "verdict": "업종 심리·기관 매도, 드라이버와 무관한 노이즈에 가까움(관찰 필요)",
+   "flows_1201_1214": {
+    "foreign": 175405,
+    "institution": -205676,
+    "individual": 41172,
+    "unit": "추정 주식 수(출처 단위 미표기)"
+   }
+  },
+  "policy_rate_kr": 0.0325,
+  "kr10y_minus_2y": -0.039
+ }
+}
