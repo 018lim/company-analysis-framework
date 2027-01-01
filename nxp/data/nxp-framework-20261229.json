@@ -5,9 +5,9 @@
  "file_type": "투자프레임",
  "created": "2026-12-29",
  "last_reported_quarter": "2026Q3",
- "next_briefing_date": "2027-02-02",
- "next_briefing_note": "4Q26 실적 발표 예상일, 회사 일정 미확정",
- "briefing_cycle": null,
+ "next_briefing_date": "2027-01-08",
+ "next_briefing_note": "4Q26 실적 발표 예상일 2027-02-02, 회사 일정 미확정",
+ "briefing_cycle": "2주마다(금요일), 2027-01-08 시작",
  "_desc": {
   "unit": "금액 백만 달러, 주당 값 달러, 비율 소수, 배수 배",
   "scenarios": "시나리오×분기: rev 매출, oi GAAP 영업이익, ni 순이익, fcf, bb 자사주, nd 순차입금, bps, sh 백만 주, roic, roe_avg 평균 자본, roe_beg 기초 자본, 드라이버 auto·iiot·mob·comm·dc 분기 매출",
