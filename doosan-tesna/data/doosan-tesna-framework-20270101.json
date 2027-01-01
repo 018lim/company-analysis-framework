@@ -842,7 +842,7 @@
   },
   "falsification_rules": {
    "D1_position": "삼성 파운드리 점유율 연속 하락 AND 파운드리 매출(달러) 전 분기 대비 감소",
-   "D4_cds": "오라클 5년 CDS 440bp 이상"
+   "D4_cds": "오라클 5년 CDS 440bp 이상; 추세(직전 점검 대비, 10/19 대비, 440bp까지)를 매회 기록"
   },
   "latest_valuation": {
    "price_date": "2026-12-30",

@@ -14,6 +14,7 @@
  "last_reported_quarter": "2026Q3",
  "next_briefing": "2027-01-15",
  "fields_added": {
+  "oracle_cds_trend": "오라클 5년 CDS 추세(bp 변화, 440bp까지 남은 폭)",
   "oracle_cds_trigger": "오라클 5년 CDS 급등 판정 기준(bp, 이상)",
   "foundry_share": "삼성 파운드리 점유율(%, 트렌드포스 매출 기준)",
   "foundry_rev_3q26": "삼성 파운드리 매출(십억 달러)과 전 분기 대비",
@@ -254,6 +255,13 @@
    "12/31": 5.2
   },
   "oracle_cds_trigger": 440,
+  "oracle_cds_trend": {
+   "since_10_19": 63.5,
+   "since_12_07": -32,
+   "since_12_17": -0.5,
+   "to_trigger": 81.5,
+   "reading": "10월보다 높은 수준, 12월 초 이후 하락 뒤 옆걸음"
+  },
   "d1_verdict_change": "약화 -> 관찰 필요: 반증 신호 기준 변경(2027-01-01 동의), 새 숫자 없음",
   "foundry_share": {
    "4Q25": 7.1,
